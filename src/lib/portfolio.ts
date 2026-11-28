@@ -184,8 +184,8 @@ export const experience: ExperienceItem[] = [
     tone: "gold",
     role: "Overall Best Student",
     org: "Akosombo International School",
-    date: "2024",
-    body: "Awarded the school’s top honour for overall academic excellence.",
+    date: "Mock 1 - 2024",
+    body: "Attained the highest overall score in the year group.",
     tags: ["Academic excellence"],
   },
   {
