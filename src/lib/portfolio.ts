@@ -153,15 +153,6 @@ export const experience: ExperienceItem[] = [
     tags: ["Algorithms", "Software systems", "AI/ML"],
   },
   {
-    kind: "Research",
-    tone: "violet",
-    role: "Research Assistant",
-    org: "Bayes Institute",
-    date: "2024 – Present",
-    body: "Conducting behavioural research on social structures and student hierarchies to inform institutional policy, and developing evidence-based intervention frameworks that improve student welfare and prevent bullying.",
-    tags: ["Behavioural research", "Policy", "Student welfare"],
-  },
-  {
     kind: "Internship",
     tone: "ember",
     role: "Software Developer Intern",
@@ -169,6 +160,15 @@ export const experience: ExperienceItem[] = [
     date: "May – June 2026",
     body: "Ghanaians living abroad often want to build a home back home, but struggle to find someone they can trust to oversee the work. I designed and built a client-facing website that brings the building site to them, sharing live photo and video updates of construction progress so families can follow every stage with confidence, wherever they are.",
     tags: ["Product thinking", "Web development", "Client trust"],
+  },
+  {
+    kind: "Research",
+    tone: "violet",
+    role: "Research Assistant",
+    org: "Bayes Institute",
+    date: "2024 – 2025",
+    body: "Conducting behavioural research on social structures and student hierarchies to inform institutional policy, and developing evidence-based intervention frameworks that improve student welfare and prevent bullying.",
+    tags: ["Behavioural research", "Policy", "Student welfare"],
   },
   {
     kind: "Internship",
