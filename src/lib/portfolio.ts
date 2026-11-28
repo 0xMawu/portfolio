@@ -23,7 +23,7 @@ import chakamCover from "@/assets/project-chakam.png";
 import edgemarketCover from "@/assets/project-edgemarket.png";
 import stonewiseCover from "@/assets/project-stonewise.png";
 
-export const name = "Mawuenam Anyawoe";
+export const name = "Mawuenam Kofi Anyawoe";
 export const handle = "0xMawu";
 export const email = "anyawoemprog@gmail.com";
 
