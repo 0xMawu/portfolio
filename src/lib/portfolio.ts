@@ -110,7 +110,7 @@ export const projects: Project[] = [
       { label: "Source", url: "https://github.com/0xMawu/EdgeMarket_G119" },
       {
         label: "Demo APK",
-        url: "https://drive.google.com/file/d/1JGr8yA5kQivuowMdUAkUwl_Fvk5rwNZ3/view?usp=drive_link",
+        url: "https://drive.google.com/file/d/1ElF0hppnsT6_kcuHGWyINn0byPYMpXQT/view?usp=drive_link",
       },
     ],
   },
