@@ -275,6 +275,7 @@ body { font-family: "Manrope", sans-serif; background: var(--ink); letter-spacin
 .category-legend .category-count { color: color-mix(in oklab, var(--sand) 32%, transparent); }
 .project-card { container-type: inline-size; aspect-ratio: 1; display: grid; grid-template-rows: minmax(0, 1fr) auto; border-radius: 16px; overflow: hidden; border-color: color-mix(in oklab, var(--tone) 35%, var(--glass-edge)); }
 .project-card .project-cover { aspect-ratio: auto; min-height: 0; display: grid; place-items: center; background: linear-gradient(135deg, var(--tone), color-mix(in oklab, var(--tone) 40%, var(--ink))); border-bottom: 1px solid color-mix(in oklab, var(--tone) 45%, var(--glass-edge)); }
+.project-card .project-cover--white { background: #fff; }
 .project-cover > span { font-family: var(--font-display); font-size: clamp(16px, 5.5cqi, 34px); line-height: 1.05; text-transform: uppercase; color: color-mix(in oklab, var(--ink) 82%, transparent); text-align: center; padding: 6cqi; }
 .project-copy { display: flex; flex-direction: column; gap: clamp(6px, 1.7cqi, 13px); padding: clamp(14px, 4.4cqi, 26px); min-height: 0; }
 .project-meta { display: flex; align-items: center; justify-content: space-between; gap: 10px; }

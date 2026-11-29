@@ -3,7 +3,17 @@ import { ArrowUpRight } from "lucide-react";
 import { projectCategories, projects } from "@/lib/portfolio";
 
 /** Cover image that falls back to the project title if the file fails to load. */
-function ProjectCover({ src, title, tone }: { src: string; title: string; tone: string }) {
+function ProjectCover({
+  src,
+  title,
+  tone,
+  whiteBg,
+}: {
+  src: string;
+  title: string;
+  tone: string;
+  whiteBg?: boolean;
+}) {
   const [broken, setBroken] = useState(false);
   const img = useRef<HTMLImageElement>(null);
 
@@ -13,7 +23,7 @@ function ProjectCover({ src, title, tone }: { src: string; title: string; tone: 
   }, []);
 
   return (
-    <div className={`project-cover tone-${tone}`}>
+    <div className={`project-cover tone-${tone}${whiteBg ? " project-cover--white" : ""}`}>
       {broken ? (
         <span className="font-display text-4xl uppercase text-ink/80">{title}</span>
       ) : (
@@ -23,7 +33,7 @@ function ProjectCover({ src, title, tone }: { src: string; title: string; tone: 
           alt={`${title} project`}
           loading="lazy"
           onError={() => setBroken(true)}
-          className="h-full w-full object-cover"
+          className={`h-full w-full ${whiteBg ? "object-contain p-6" : "object-cover"}`}
         />
       )}
     </div>
@@ -55,7 +65,12 @@ export function Projects() {
         <div className="projects-grid mt-10">
           {ordered.map(({ project, cat }) => (
             <article key={project.n} className={`project-card liquid-glass tone-${cat.tone}`}>
-              <ProjectCover src={project.image} title={project.title} tone={cat.tone} />
+              <ProjectCover
+                src={project.image}
+                title={project.title}
+                tone={cat.tone}
+                whiteBg={project.title === "Chakam"}
+              />
               <div className="project-copy">
                 <div className="project-meta">
                   <span className="kind-pill">{cat.label}</span>
