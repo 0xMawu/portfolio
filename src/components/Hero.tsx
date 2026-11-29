@@ -20,6 +20,8 @@ export function Hero({ started }: { started: boolean }) {
       >
         <NameScramble text="Mawuenam" start={started} nonce={nonce} />
         <br />
+        <NameScramble text="Kofi" start={started} nonce={nonce} />
+        <br />
         <NameScramble text="Anyawoe" className="text-ember" start={started} nonce={nonce} />
       </h1>
       <div className="mt-8 flex flex-wrap items-center justify-between gap-6">
