@@ -91,7 +91,7 @@ export const projects: Project[] = [
       "Google Drive API",
     ],
     links: [
-      { label: "Live app", url: "https://app-production-3928.up.railway.app/find/photos" },
+      { label: "Live app", url: "https://chakam.up.railway.app/find/photos" },
       { label: "Source", url: "https://github.com/0xMawu/chakam" },
     ],
   },
